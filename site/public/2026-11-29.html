@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#17171a" media="(prefers-color-scheme:dark)"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><title>과학기술 데일리 브리핑 2026-11-29</title><style>
+:root{
+  color-scheme:light dark;
+  --bg:#fff; --ink:#1b1b1f; --ink2:#5a5e6b; --rule:#e5e5ea; --accent:#3b5bdb; --bar:#5b7cfa; --quote:#f4f6fb;
+  --btn-ink:#fff; --flag-bg:#fff1cc; --flag-ink:#6b4a00;
+  --en:#5b7cfa; --zh:#e5675c; --ja:#e0a43a; --ko:#3fb68b;
+  --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#17171a; --ink:#e8e8ec; --ink2:#a0a4b0; --rule:#2e3037; --accent:#8ea6ff; --bar:#5b7cfa; --quote:#22242b;
+  --btn-ink:#10131f; --flag-bg:#3a2f10; --flag-ink:#f1d48a;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1rem}
+
+/* 상단 바 */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:1rem;height:3rem}
+.bar a.home{font-weight:700;font-size:.95rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+.bar nav{display:flex;gap:1.1rem;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:.875rem;color:var(--ink2);text-decoration:none;white-space:nowrap;padding:.5rem 0}
+.bar nav a:hover{color:var(--accent)}
+
+/* 머리글 */
+.head{padding:2.25rem 0 .5rem}
+.date{font:700 clamp(1.75rem,6vw,2.25rem)/1.25 var(--sans);letter-spacing:-.02em;margin:0}
+.date small{display:block;font:400 .875rem/1.6 var(--sans);letter-spacing:0;color:var(--ink2);margin-bottom:.2rem}
+.lede{margin:1.5rem 0 0;padding:.9rem 1.25rem;background:var(--quote);border-left:4px solid var(--bar);border-radius:0 .5rem .5rem 0}
+.lede p{margin:.45rem 0}
+
+/* 언어 비율 막대 */
+.mix{margin:1.5rem 0 0}
+.mix .strip{display:flex;height:.4rem;border-radius:.2rem;overflow:hidden;gap:2px}
+.mix .strip i{display:block;min-width:.5rem}
+.mix ul{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;list-style:none;margin:.6rem 0 0;padding:0;font-size:.8125rem;color:var(--ink2)}
+.mix li{display:flex;align-items:center;gap:.4rem}
+.en{--c:var(--en)}.zh{--c:var(--zh)}.ja{--c:var(--ja)}.ko{--c:var(--ko)}
+.strip i,.dot{background:var(--c)}
+.dot{display:inline-block;width:.5rem;height:.5rem;border-radius:50%;flex:none}
+
+/* 섹션과 기사 */
+section{scroll-margin-top:3rem}
+h2{font:700 1.4rem/1.4 var(--sans);letter-spacing:-.01em;margin:2.5rem 0 .25rem;padding-bottom:.4rem;border-bottom:2px solid var(--rule)}
+.intro{color:var(--ink2);font-size:.9375rem;margin:.6rem 0 0}
+article{padding:1.4rem 0;border-bottom:1px solid var(--rule)}
+article:last-of-type{border-bottom:0}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .6rem;font-size:.8125rem;color:var(--ink2);margin:0 0 .35rem}
+.meta .dot{margin-right:-.2rem}
+.flag{background:var(--flag-bg);color:var(--flag-ink);border-radius:.25rem;padding:0 .4rem;font-size:.75rem;line-height:1.6}
+h3{font:700 1.1875rem/1.5 var(--sans);margin:0 0 .45rem;letter-spacing:-.01em}
+h3 a{color:var(--ink);text-decoration:none}
+h3 a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+article p{margin:0 0 .7rem}
+.after{border-left:3px solid var(--bar);padding-left:.9rem;margin:1rem 0 .75rem}
+.after b{font-weight:700;color:var(--accent);margin-right:.4rem}
+.cite{font-size:.8125rem;color:var(--ink2);margin:0}
+
+/* 글 아래 */
+details{margin:2.25rem 0 0;color:var(--ink2);font-size:.875rem}
+summary{cursor:pointer;padding:.5rem 0}
+details ul{margin:.5rem 0 0;padding-left:1.1rem}
+details li{margin:.25rem 0;word-break:break-all}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.75rem 0 0;padding:1.25rem 0;border-top:1px solid var(--rule);font-size:.9375rem}
+.pager a{text-decoration:none}
+.pager a:hover{text-decoration:underline}
+footer{padding:1.25rem 0 3rem;color:var(--ink2);font-size:.8125rem}
+
+/* 목록 페이지 */
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;padding:2.25rem 0 1rem}
+.top h1{font:700 1.5rem/1.3 var(--sans);margin:0;letter-spacing:-.02em}
+.top p{margin:.3rem 0 0;color:var(--ink2);font-size:.9375rem}
+.latest{padding:.5rem 0 1.75rem;border-bottom:2px solid var(--rule)}
+.latest .read{display:inline-block;margin-top:1.25rem;font-weight:700;text-decoration:none}
+.latest .read:hover{text-decoration:underline}
+.days{list-style:none;margin:0;padding:0}
+.days a{display:grid;grid-template-columns:8.5rem 1fr;gap:.25rem 1.25rem;padding:1rem 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.days a:hover .d{color:var(--accent)}
+.days .d{font-weight:700}
+.days .s{color:var(--ink2);font-size:.9375rem}
+.days h2{margin-top:2rem}
+@media (max-width:30rem){.days a{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body><header class="bar"><div class="wrap"><a class="home" href="./">브리핑</a><nav aria-label="섹션"><a href="#sec0">최신 동향</a><a href="#sec1">숨은 흥미 연구</a><a href="#sec2">5년 전 재조명</a></nav></div></header><main class="wrap"><div class="head"><h1 class="date"><small>일요일</small>2026년 11월 29일</h1><div class="lede"><p>예일대에서 칼로리 제한 없이 노화 방지 효과를 얻을 길을 열고, 제임스 웹 우주망원경이 130억 년 전 우주 최초의 별 흔적을 간직한 은하를 발견했습니다.</p><p>또한, 바닷새로 불법 선박을 감시하고 일각고래 외뿔의 공학적 비밀을 밝히는 등 숨겨진 흥미로운 연구들이 공개되었습니다.</p><p>31만년 전 초기 호모 사피엔스 얼굴 복원, 중력 통신 연구, 그리고 엔비디아의 새로운 이미지 생성 AI 등 과학기술의 최전선과 과거를 잇는 다양한 소식들을 전해드립니다.</p></div><div class="mix" role="group" aria-label="언어권별 기사 수"><div class="strip" aria-hidden="true"><i class="en" style="flex:4"></i><i class="zh" style="flex:3"></i><i class="ja" style="flex:4"></i><i class="ko" style="flex:4"></i></div><ul><li class="en"><span class="dot"></span>영어 4건</li><li class="zh"><span class="dot"></span>중국어 3건</li><li class="ja"><span class="dot"></span>일본어 4건</li><li class="ko"><span class="dot"></span>한국어 4건</li></ul></div></div><section id="sec0"><h2>최신 동향</h2><article><p class="meta zh"><span class="dot"></span><span>중국어권</span><span>Solidot</span></p><h3><a href="https://www.solidot.org/story?sid=86008" target="_blank" rel="noopener noreferrer">물리학자들, 중력으로 차단 불가능한 메시지 전송 연구</a></h3><p>물리학자들이 중력을 이용해 차단이 불가능한 메시지를 보내는 방법을 연구하고 있다는 소식입니다. 기존의 전자기파 기반 통신 방식은 전파 방해 등으로 차단될 수 있지만, 중력을 이용한 통신은 이러한 제약에서 자유로울 수 있습니다. 이 연구는 미래의 안전하고 확실한 정보 전달 기술 개발에 새로운 가능성을 열어줄 수 있습니다.</p><p>(본문 미확인, 제목·요약 기준)</p></article><article><p class="meta zh"><span class="dot"></span><span>중국어권</span><span>구글뉴스(과학연구)</span></p><h3><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNU1FCZHJiVVkyaWw0Z2twT1lwUkpFdUhtaVhCYXZLVFk2UlNmM183SFloUVpuaHdJQW9FdlZTZjRtQXJoV0ZrcmUyVHJSWUVES3R4YW1UejdQcUJPTXRlUkIxTEcwcGZmNl9RYzJLU2YwTzMzYmY2aGF6U3l2QU1yZGhfVW5Obk1PMFRMXw?oc=5" target="_blank" rel="noopener noreferrer">교과서 속 이온 법칙을 깨뜨린 ‘반이온 한정 효과’ 발견</a></h3><p>중국 과학기술대학 연구팀이 이온이 좁은 공간에 갇힐 때 기존 교과서 지식과 다른 새로운 현상인 &#x27;반이온 한정 효과&#x27;를 발견하며 이온 한정 전송 분야에서 획기적인 발전을 이루었습니다. 이는 이온이 특정 환경에서 물질을 전달하는 방식에 대한 고전적인 도난-매닝(Donnan-Manning) 모델의 한계를 넘어선 것입니다. 이 발견은 이온 전도성 재료 개발 등 다양한 과학기술 분야에 영향을 미칠 수 있습니다.</p><p>(본문 미확인, 제목·요약 기준)</p></article><article><p class="meta ja"><span class="dot"></span><span>일본어권</span><span>Gigazine</span></p><h3><a href="https://gigazine.net/news/20261129-invisivle-tatoo-inks/" target="_blank" rel="noopener noreferrer">자외선으로 나타나고 시간이 지나면 사라지는 &#x27;투명 타투 잉크&#x27; 개발</a></h3><p>콜로라도 대학 볼더 캠퍼스 연구진이 UV 라이트를 쬐면 색이 나타나고 시간이 지나면 사라지는 새로운 타투 잉크를 개발했습니다. 이 잉크는 빛을 받으면 색이 변하는 광변색(photochromic) 재료를 의료용으로 승인된 폴리메틸메타크릴레이트(PMMA)라는 폴리머에 봉입하여 안정성과 안전성을 확보했습니다. 이 기술은 패션 외에도 치료 부위 표시 등 의료 분야에서 영구적인 자국 없이 활용될 수 있어 환자의 트라우마를 줄이는 데 기여할 것으로 기대됩니다.</p></article><article><p class="meta ja"><span class="dot"></span><span>일본어권</span><span>Gigazine</span></p><h3><a href="https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/" target="_blank" rel="noopener noreferrer">엔비디아, 새로운 이미지 생성 AI &#x27;Nemotron-Labs-Image-30B-A3B&#x27; 공개</a></h3><p>엔비디아가 오픈소스 이미지 생성 AI 모델인 &#x27;Nemotron-Labs-Image-30B-A3B&#x27;를 공개했습니다. 이 모델은 기존의 이미지 생성 AI들이 주로 사용하는 &#x27;확산 모델&#x27;과 달리 대규모 언어 모델(LLM)에서 주로 쓰이는 &#x27;자기회귀 모델&#x27; 방식을 채택한 것이 특징입니다. 이 모델은 다른 시각 콘텐츠 생성 시스템과 결합될 경우 GPT-Image-2를 뛰어넘는 성능을 보여주며, 실사 이미지부터 글자가 포함된 인포그래픽까지 다양한 콘텐츠를 생성할 수 있습니다.</p></article><article><p class="meta ko"><span class="dot"></span><span>한국어권</span><span>한겨레 과학</span></p><h3><a href="https://www.hani.co.kr/arti/science/science_general/1289172.html" target="_blank" rel="noopener noreferrer">31만년 전 초기 호모 사피엔스 얼굴 디지털 복원</a></h3><p>국제 연구진이 31만년 전 북아프리카 모로코에서 발견된 가장 오래된 호모 사피엔스(현생 인류) 화석의 얼굴을 디지털 방식으로 복원했습니다. 복원 결과, 초기 호모 사피엔스는 뇌 크기는 현대인과 거의 비슷했지만, 얼굴은 오늘날의 우리보다 더 넓고 투박한 형태를 지녔던 것으로 나타났습니다. 연구팀은 여러 개체의 두개골 화석을 조합하고 법의학적 안면 근사 기법을 활용해 3차원 모델을 만들었으며, 이는 뇌와 얼굴이 서로 다른 속도로 진화했음을 시사합니다.</p></article><article><p class="meta ko"><span class="dot"></span><span>한국어권</span><span>한겨레 과학</span></p><h3><a href="https://www.hani.co.kr/arti/science/science_general/1288968.html" target="_blank" rel="noopener noreferrer">별이 별을 흡수하는 ‘공통 외피 단계’ 전 과정 사상 최초 포착</a></h3><p>국제 연구진이 제임스웹 우주망원경 등 여러 관측 장비를 동원해, 한 별이 늙어서 팽창하며 다른 별을 흡수하는 ‘공통 외피 단계’의 전 과정을 사상 처음으로 포착했습니다. 연구팀은 안드로메다은하의 적색거성을 8년간 관찰하던 중, 작은 동반별이 거성 안으로 나선형으로 추락하여 파괴되고 거대한 폭발을 일으키는 과정을 직접 확인했습니다. 이 획기적인 관측은 별의 진화 과정에서 중요한 공통 외피 단계의 작동 원리를 이해하는 데 결정적인 단서를 제공할 것으로 기대됩니다.</p></article><article><p class="meta ko"><span class="dot"></span><span>한국어권</span><span>HelloDD</span></p><h3><a href="http://www.hellodd.com/news/articleView.html?idxno=114029" target="_blank" rel="noopener noreferrer">한국생산기술연구원, 양자점 난제 해결 및 전자 에너지 전달 기술 개발</a></h3><p>한국생산기술연구원(생기원)이 양자점(퀀텀닷) 분야의 오랜 난제를 해결하고 전자에 에너지를 효율적으로 전달하는 기술을 개발하여 그 연구 성과를 국제학술지 &#x27;네이처&#x27;에 게재했습니다. 연구팀은 마치 비행 중 연료를 공급하듯 전자에 에너지를 &#x27;공중급유&#x27;하는 새로운 메커니즘을 밝혀낸 것으로 보입니다. 이 기술은 차세대 디스플레이, 태양전지, 의료 진단 등 양자점의 다양한 응용 분야에서 성능을 획기적으로 향상시킬 수 있을 것으로 기대됩니다.</p><p>(본문 미확인, 제목·요약 기준)</p></article><article><p class="meta ko"><span class="dot"></span><span>한국어권</span><span>구글뉴스(연구)</span></p><h3><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYmctYUJYcDBadTV0QmdMX2g4bDZXdjR6WmkyYlllQnl1V05ZYzRHcmRjTkowLWh1d0Z3Yk82bXJPRDQ2VFRwRThTWWxDUURfbExNSjQxSdIBU0FVX3lxTE40UVBSY0o3QUlQUDlnLXRyMm5vMnViaDBGeGx5cWVjVUZLZFI1UWx1Rlh3OGsyVTFiMkNWREtwYlJvR25NNnJMT1RRcDNVUndEWGxF?oc=5" target="_blank" rel="noopener noreferrer">UNIST, 빛으로 움직이는 초소형 로봇 이용 뇌 약물 전달 기술 개발</a></h3><p>UNIST(울산과학기술원) 연구진이 빛을 쬐면 스스로 움직이는 초소형 로봇을 개발하고, 이를 뇌 약물 전달 기술에 활용할 가능성을 제시했습니다. 이 초소형 로봇은 외부에서 빛을 조작하여 특정 위치로 정밀하게 이동할 수 있습니다. 이러한 기술은 뇌혈관장벽 때문에 약물 전달이 어려운 뇌 질환 치료에 혁신적인 돌파구를 마련하여, 뇌졸중이나 뇌종양과 같은 질병의 치료 효율을 크게 높일 것으로 기대됩니다.</p><p>(본문 미확인, 제목·요약 기준)</p></article><article><p class="meta en"><span class="dot"></span><span>영어권</span><span>ScienceDaily</span></p><h3><a href="https://www.sciencedaily.com/releases/2026/11/261128010416.htm" target="_blank" rel="noopener noreferrer">칼로리 제한 없이 노화 방지 효과 얻을 길 열렸다</a></h3><p>예일대 과학자들이 칼로리 섭취를 극단적으로 제한하지 않고도 노화 방지 효과를 얻을 수 있는 방법을 발견했습니다. 연구팀은 면역 시스템 단백질인 &#x27;보체 성분 3(C3)&#x27;에 주목했습니다. 칼로리 섭취를 11~14% 줄인 사람들의 혈액에서 노화 관련 만성 염증의 주요 지표인 C3 단백질 수치가 현저히 감소하는 것을 확인했으며, 특히 백색 지방 조직이 이 C3 수치 감소에 핵심적인 역할을 한다는 것을 밝혀냈습니다. 이 연구는 칼로리 제한의 부작용 없이 건강 수명을 연장할 수 있는 새로운 치료법 개발의 가능성을 제시합니다.</p></article><article><p class="meta en"><span class="dot"></span><span>영어권</span><span>ScienceDaily</span></p><h3><a href="https://www.sciencedaily.com/releases/2026/11/261126063322.htm" target="_blank" rel="noopener noreferrer">130억 년 전, 우주 최초의 별 흔적 간직한 원시 은하 발견</a></h3><p>제임스 웹 우주망원경이 약 130억 년 전, 빅뱅 이후 8억 년 만에 존재했던 거의 &#x27;원시적인&#x27; 은하 &#x27;LAP1-B&#x27;를 발견했습니다. 연구팀은 거대한 은하단이 빛을 100배 확대하는 &#x27;중력 렌즈&#x27; 현상을 활용하여 이 희미한 은하의 화학 성분을 분석했습니다. 이 은하는 태양의 240분의 1에 불과한 낮은 산소 함량을 보여, 우주 최초의 별인 &#x27;항성 3세대(Population III stars)&#x27;의 화학적 흔적을 간직하고 있을 가능성이 제기되어, 초기 은하 형성 과정과 생명 필수 원소의 확산 과정을 이해하는 데 중요한 단서를 제공합니다.</p></article></section><section id="sec1"><h2>숨은 흥미 연구</h2><article><p class="meta zh"><span class="dot"></span><span>중국어권</span><span>Solidot</span></p><h3><a href="https://www.solidot.org/story?sid=86016" target="_blank" rel="noopener noreferrer">바닷새로 AIS 신호 끈 선박 감시</a></h3><p>과학자들이 AIS(선박자동식별장치) 신호를 끈 선박을 감시하기 위해 바닷새를 활용하고 있습니다. 이 기술은 AIS 신호가 꺼져 있어 추적이 어려운 선박들의 활동을 파악하는 데 도움을 줄 수 있습니다. 이는 불법 조업이나 밀수 등 해상 범죄를 추적하는 새로운 방법이 될 수 있을 것으로 기대됩니다.</p><p>(본문 미확인, 제목·요약 기준)</p></article><article><p class="meta ja"><span class="dot"></span><span>일본어권</span><span>Gigazine</span></p><h3><a href="https://gigazine.net/news/20261129-japanese-height-history/" target="_blank" rel="noopener noreferrer">일본인의 평균 신장, 약 1500년간 지속적으로 감소</a></h3><p>독일 연구팀이 유라시아 대륙의 광범위한 골격 데이터를 분석한 결과, 일본인의 평균 신장이 기원후 500년경부터 1900년경까지 약 1500년 동안 지속적으로 감소해왔음이 밝혀졌습니다. 특히 일본 여성의 신장 감소 추세가 두드러지게 나타났습니다. 이는 과거 인구의 영양 상태와 건강 수준을 추정하는 데 활용될 수 있습니다. 연구팀은 이러한 현상이 농업 기술 발전에도 불구하고 인구 밀도 증가로 인해 1인당 식량 공급량이 정체되는 &#x27;맬서스의 덫&#x27;과 관련이 있을 수 있다고 분석했습니다.</p></article><article><p class="meta ja"><span class="dot"></span><span>일본어권</span><span>Gigazine</span></p><h3><a href="https://gigazine.net/news/20261128-light-speed-discovered-350-years-ago/" target="_blank" rel="noopener noreferrer">350년 전, 현대 장비 없이 빛의 유한한 속도를 발견한 방법</a></h3><p>1676년 덴마크 천문학자 올레 뢰머가 현대적인 정밀 측정 장비 없이도 빛의 속도가 유한하다는 사실을 최초로 관측을 통해 입증했습니다. 뢰머는 목성의 위성 이오(Io)가 목성 그림자에 가려지는 현상을 상세히 기록하며, 지구와 목성 사이의 거리에 따라 이오가 나타나는 시각이 규칙적으로 변화하는 것을 발견했습니다. 이는 빛이 이동하는 데 시간이 걸린다는 것을 의미하며, 비록 당시 계산된 빛의 속도는 현재 값과 차이가 있었지만, 빛이 유한한 속도를 가진다는 사실을 실증적으로 보여주었다는 점에서 큰 의미를 가집니다.</p></article><article><p class="meta en"><span class="dot"></span><span>영어권</span><span>ScienceDaily</span></p><h3><a href="https://www.sciencedaily.com/releases/2026/11/261126063316.htm" target="_blank" rel="noopener noreferrer">일각고래 외뿔에 숨겨진 놀라운 공학적 비밀 밝혀져</a></h3><p>일각고래(narwhal)의 전설적인 &#x27;외뿔&#x27;, 즉 길게 뻗은 어금니가 놀라운 공학적 비밀을 품고 있음이 국제 연구팀에 의해 밝혀졌습니다. 첨단 X선 이미징 기술을 활용하여 어금니의 미세 구조를 분석한 결과, 겉보기에는 하나의 나선형이지만 실제로는 서로 반대 방향으로 꼬인 두 개의 나선 구조가 정교하게 얽혀 있어 매우 안정적이고 견고한 복합 재료 구조를 형성하고 있음이 드러났습니다. 이 독특한 생체 구조는 물속의 강한 힘을 견디면서도 유연성을 유지하게 해, 생체 모방 공학 분야에 영감을 줄 수 있을 것으로 기대됩니다.</p></article><article><p class="meta en"><span class="dot"></span><span>영어권</span><span>Phys.org</span></p><h3><a href="https://phys.org/news/2026-11-drone-poop-sniffing-dog-scientists.html" target="_blank" rel="noopener noreferrer">드론과 탐지견으로 멸종 위기 범고래 건강 상태 확인</a></h3><p>과학자들이 드론과 특수 훈련된 대변 탐지견을 활용하여 멸종 위기에 처한 범고래(orca)의 건강 상태를 확인하고 있습니다. 이 독특한 방법은 드론으로 범고래의 배설물을 찾아내고, 탐지견이 이를 정확하게 수집하는 방식으로 진행됩니다. 이처럼 비침습적인 방식으로 범고래에게 스트레스를 주지 않으면서도 건강 상태, 번식 여부, 독성 물질 노출 등 중요한 생태 정보를 얻을 수 있어 멸종 위기종 보호 활동에 큰 도움을 줄 것으로 기대됩니다.</p><p>(본문 미확인, 제목·요약 기준)</p></article></section><section id="sec2"><h2>5년 전 재조명 (2021년)</h2><p class="intro">2021년은 과학기술 분야에서 여러 흥미롭고 중요한 연구들이 발표된 한 해였습니다. 다음은 당시 주목받았으며, 이후 5년 동안 꾸준히 발전해 온 세 가지 주요 과학기술 연구입니다.</p><article><h3>줄기세포로 만든 인공 배아 개발</h3><p>2021년, 이스라엘 바이츠만 과학 연구소와 영국 케임브리지 대학교의 연구진들은 각각 독립적으로 정자와 난자 없이 줄기세포만으로 생쥐의 초기 배아를 만들어냈습니다. 이 연구는 포유류 발달의 초기 단계를 자궁 밖에서 관찰하고 조작할 수 있게 함으로써 선천적 기형, 불임, 그리고 장기 형성 과정을 이해하는 새로운 길을 열었습니다.</p><p>2022년에는 바이츠만 연구소의 야콥 한나(Jacob Hanna) 교수팀이 뇌, 박동하는 심장, 다른 장기들을 갖춘 합성 생쥐 배아를 자궁 없이 약 8.5일간(쥐의 임신 기간의 거의 절반) 발달시키는 데 성공했습니다. 2023년에는 케임브리지와 칼텍 등 여러 팀이 줄기세포로 초기 인간 배아 모델을 만들었으며, 이는 완전한 배아는 아니지만 인간 배아의 핵심 구조를 모방하여 윤리적 논의와 함께 새로운 연구 도구를 제공하고 있습니다. 이 연구들은 현재 합성 인간 배아 모델에 대한 국제적 윤리 가이드라인 논의를 활발히 진행시키고 있습니다.</p><p class="after"><b>그 후</b></p><p class="cite">출처 Science, 2021; Nature, 2021; Cell, 2022</p></article><article><h3>정신 건강 치료를 위한 환각제(Psychedelics) 연구 재조명</h3><p>2021년에는 PTSD(외상 후 스트레스 장애) 치료를 위한 MDMA-보조 심리치료와 우울증 치료를 위한 실로시빈(Psilocybin)에 대한 유망한 임상 2상 시험 결과가 발표되면서, 정신 건강 분야에서 환각제의 치료적 잠재력이 크게 부각되었습니다. 이는 환각제에 대한 과거의 부정적 인식을 넘어, 기존 치료법에 잘 반응하지 않는 심각한 정신 질환에 대한 혁신적인 치료제로 인정받는 계기가 되었습니다.</p><p>2023년 호주는 PTSD 치료를 위한 MDMA와 치료 저항성 우울증 치료를 위한 실로시빈을 특정 조건 하에 정신과 의사가 합법적으로 처방할 수 있도록 허용한 최초의 국가가 되었습니다. 2024년에는 FDA가 PTSD에 대한 MDMA-보조 요법을 승인할 것으로 예상되었으나, 일부 지연이 발생하기도 했습니다. 2025년과 2026년에도 우울증, 불안, 중독 등 다양한 정신 건강 문제를 위한 다양한 환각제(실로시빈, LSD, DMT 등)의 임상 시험이 지속적으로 확대되고 있으며, 전 세계적으로 제약 회사와 규제 기관의 관심이 커지고 있습니다.</p><p class="after"><b>그 후</b></p><p class="cite">출처 JAMA Psychiatry, 2021; Nature Medicine, 2023</p></article><article><h3>DNA 기반 데이터 저장 기술 발전</h3><p>2021년, 전 세계 여러 연구 그룹은 DNA 데이터 저장 분야에서 중요한 진전을 보였으며, 개선된 인코딩, 검색 및 오류 수정 방법을 시연했습니다. 특히 중국의 노스웨스트 대학교와 미국의 하버드 대학교 연구진은 합성 DNA에 방대한 양의 디지털 정보를 저장하고 효율적으로 검색하는 능력을 보여주며 이 분야를 더욱 발전시켰습니다.</p><p>2022년에서 2023년 사이에는 DNA 데이터 저장의 확장성을 위한 자동화된 DNA 합성 및 시퀀싱 기술 개발에 상당한 발전이 있었습니다. 또한 DNA 데이터의 쓰기 및 읽기 비용 효율성과 속도를 향상시키기 위한 노력도 집중적으로 이루어졌습니다. 2024년부터 2026년 현재까지 기업과 학술 기관들은 기술 표준화를 가속화하고 상용화를 추진하기 위해 DNA 데이터 저장 연합(DNA Data Storage Alliance)과 같은 컨소시엄을 형성하고 있습니다. 아직 초기 단계지만, DNA와 실리콘 기반 솔루션을 결합한 하이브리드 저장 시스템 개발을 포함하여 실질적인 응용을 향한 꾸준한 진전이 이루어지고 있습니다.</p><p class="after"><b>그 후</b></p><p class="cite">출처 Nature Materials, 2021; Science Advances, 2021; Nature Communications, 2023</p></article></section><nav class="pager" aria-label="다른 날짜"><a href="2026-11-28.html">이전 리포트 2026-11-28</a><span></span></nav></main><footer class="wrap">영어, 중국어, 일본어, 한국어 매체에서 모아 한국어로 정리했어요. 기사 제목을 누르면 원문으로 이동합니다.</footer></body></html>
